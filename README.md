@@ -6,7 +6,7 @@
 
 A one-line excuse for a phone that is about to die. Under 25 words, printed by a single stdlib-only Python file.
 
-> 12% battery: I'm not a location pin, I'm the dot. Follow it, I'm already on my way.
+> 12%, two-minute warning: not a location pin, just the dot, already on my way.
 
 Slug: `u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d`
 

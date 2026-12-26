@@ -1,6 +1,6 @@
 import os
 
-LINE = "12% battery: I'm not a location pin, I'm the dot. Follow it, I'm already on my way."
+LINE = "12%, two-minute warning: not a location pin, just the dot, already on my way."
 
 for d in ("/output", "output") if os.name == "posix" else ("output",):
     try:
